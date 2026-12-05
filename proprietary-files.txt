@@ -1,4 +1,4 @@
-# Extracted from blazer-ota-cp2a.260605.012
+# Extracted from Google Pixel cubs CP4A.261205.008.B2 (16937301)
 
 # Lockscreen clocks
 system_ext/priv-app/SystemUIClocks-BigNum/SystemUIClocks-BigNum.apk
